@@ -1,0 +1,794 @@
+{
+  "date": "2026-12-02",
+  "generated": "2026-12-01T22:44:35.739Z",
+  "awesome": [],
+  "releases": [
+    {
+      "repo": "anthropics/claude-code",
+      "section": "claude",
+      "tag": "v2.1.334",
+      "previous": "v2.1.332",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.334"
+    },
+    {
+      "repo": "anthropics/claude-agent-sdk-typescript",
+      "section": "claude",
+      "tag": "v0.3.334",
+      "previous": "v0.3.332",
+      "url": "https://github.com/anthropics/claude-agent-sdk-typescript/releases/tag/v0.3.334"
+    },
+    {
+      "repo": "upstash/context7",
+      "section": "mcp",
+      "tag": "@upstash/context7-mcp@4.9.2",
+      "previous": "@upstash/context7-mcp@4.9.1",
+      "url": "https://github.com/upstash/context7/releases/tag/%40upstash%2Fcontext7-mcp%404.9.2"
+    },
+    {
+      "repo": "laravel/framework",
+      "section": "laravel",
+      "tag": "v13.45.0",
+      "previous": "v13.44.1",
+      "url": "https://github.com/laravel/framework/releases/tag/v13.45.0"
+    },
+    {
+      "repo": "laravel/boost",
+      "section": "laravel",
+      "tag": "v2.11.1",
+      "previous": "v2.10.4",
+      "url": "https://github.com/laravel/boost/releases/tag/v2.11.1"
+    },
+    {
+      "repo": "laravel/ai",
+      "section": "laravel",
+      "tag": "v1.4.3",
+      "previous": "v1.4.2",
+      "url": "https://github.com/laravel/ai/releases/tag/v1.4.3"
+    },
+    {
+      "repo": "filamentphp/filament",
+      "section": "laravel",
+      "tag": "v5.12.4",
+      "previous": "v5.12.2",
+      "url": "https://github.com/filamentphp/filament/releases/tag/v5.12.4"
+    },
+    {
+      "repo": "microsoft/playwright",
+      "section": "testing",
+      "tag": "v1.65.2",
+      "previous": "v1.65.1",
+      "url": "https://github.com/microsoft/playwright/releases/tag/v1.65.2"
+    },
+    {
+      "repo": "github/spec-kit",
+      "section": "architecture",
+      "track": "t3",
+      "tag": "v1.4.6",
+      "previous": "v1.4.5",
+      "url": "https://github.com/github/spec-kit/releases/tag/v1.4.6"
+    },
+    {
+      "repo": "n8n-io/n8n",
+      "section": "automation",
+      "tag": "n8n@3.5.0",
+      "previous": "n8n@3.4.1",
+      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.5.0"
+    },
+    {
+      "repo": "vercel/ai",
+      "section": "llm",
+      "tag": "ai@7.0.187",
+      "previous": "ai@7.0.185",
+      "url": "https://github.com/vercel/ai/releases/tag/ai%407.0.187"
+    },
+    {
+      "repo": "UKGovernmentBEIS/inspect_ai",
+      "section": "agents",
+      "track": "t3",
+      "tag": "0.3.294",
+      "previous": "0.3.292",
+      "url": "https://github.com/UKGovernmentBEIS/inspect_ai/releases/tag/0.3.294"
+    },
+    {
+      "repo": "langfuse/langfuse",
+      "section": "agents",
+      "track": "t3",
+      "tag": "v4.91.0",
+      "previous": "v4.89.0",
+      "url": "https://github.com/langfuse/langfuse/releases/tag/v4.91.0"
+    },
+    {
+      "repo": "NVIDIA/OpenShell",
+      "section": "agents",
+      "track": "t3",
+      "tag": "v0.1.11",
+      "previous": "v0.1.10",
+      "url": "https://github.com/NVIDIA/OpenShell/releases/tag/v0.1.11"
+    }
+  ],
+  "trending": [
+    {
+      "repo": "EL4CTEO/fast-anything",
+      "section": "skills",
+      "topic": "claude-code",
+      "url": "https://github.com/EL4CTEO/fast-anything",
+      "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.",
+      "stars": 5311,
+      "created": "2026-11-21T14:40:27Z",
+      "language": "Rust",
+      "new": false
+    },
+    {
+      "repo": "nexu-io/opengame",
+      "section": "skills",
+      "topic": "claude-code",
+      "url": "https://github.com/nexu-io/opengame",
+      "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
+      "stars": 4516,
+      "created": "2026-11-25T10:35:45Z",
+      "language": "TypeScript",
+      "new": false
+    },
+    {
+      "repo": "DeadInternetStudios/100x-engineer-skill",
+      "section": "skills",
+      "topic": "claude-code",
+      "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+      "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
+      "stars": 3253,
+      "created": "2026-11-23T11:06:07Z",
+      "language": "JavaScript",
+      "new": false
+    },
+    {
+      "repo": "qianyiai/KuroCat",
+      "section": "skills",
+      "topic": "claude-code",
+      "url": "https://github.com/qianyiai/KuroCat",
+      "description": "KuroCat (唯一官网 kurocat.org) — Free open-source 3D/2D desktop typing cat & AI companion (Bongo Cat alternative · MCP · Win/Mac/Linux/Android)",
+      "stars": 2444,
+      "created": "2026-11-21T15:49:31Z",
+      "language": "Rust",
+      "new": false
+    },
+    {
+      "repo": "clipy-recorder/clipy",
+      "section": "skills",
+      "topic": "claude-code",
+      "url": "https://github.com/clipy-recorder/clipy",
+      "description": "The AI-native screen recorder. Record your screen and talk; the people you share it with and your AI agents both get it.",
+      "stars": 1826,
+      "created": "2026-11-22T16:08:49Z",
+      "language": "Rust",
+      "new": false
+    },
+    {
+      "repo": "danielwh2/sprite-stacking",
+      "section": "skills",
+      "topic": "claude-code",
+      "url": "https://github.com/danielwh2/sprite-stacking",
+      "description": "Agent skill: turn four pixel art views into fake-3D sprites you can spin. Works with Claude Code, Codex, Cursor, OpenCode, Gemini CLI, Pi.",
+      "stars": 1353,
+      "created": "2026-11-20T14:32:43Z",
+      "language": "HTML",
+      "new": false
+    },
+    {
+      "repo": "erkamyaman/safe-anything",
+      "section": "skills",
+      "topic": "claude-code",
+      "url": "https://github.com/erkamyaman/safe-anything",
+      "description": "Find the holes before someone else does. A security reviewer for your code and your AI agent: 110 rules · 9 languages · 15 lockfile formats · MCP server, Claude Code plugin and GitHub Action. 100% Rust.",
+      "stars": 954,
+      "created": "2026-11-22T16:44:10Z",
+      "language": "Rust",
+      "new": false
+    },
+    {
+      "repo": "JimLiu/open-artifact",
+      "section": "skills",
+      "topic": "claude-code",
+      "url": "https://github.com/JimLiu/open-artifact",
+      "description": "Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export slides, UI designs, design systems, whiteboards, sheets, dashboards, docs, and motion.",
+      "stars": 865,
+      "created": "2026-11-17T02:25:25Z",
+      "language": "TypeScript",
+      "new": false
+    },
+    {
+      "repo": "Moh4696/inkworks-skill",
+      "section": "skills",
+      "topic": "claude-code",
+      "url": "https://github.com/Moh4696/inkworks-skill",
+      "description": "Inkworks: an agent skill for interactive 3D how-it-works pages drawn like an engineering sheet.",
+      "stars": 743,
+      "created": "2026-11-25T09:26:33Z",
+      "language": "JavaScript",
+      "new": false
+    },
+    {
+      "repo": "Developing-Gamer/agent-sim",
+      "section": "skills",
+      "topic": "claude-code",
+      "url": "https://github.com/Developing-Gamer/agent-sim",
+      "description": "iOS simulators for AI agents, on Linux VMs (No GPU).",
+      "stars": 674,
+      "created": "2026-11-21T20:26:12Z",
+      "language": "Rust",
+      "new": false
+    },
+    {
+      "repo": "fahniazz/claude-shorts-skills",
+      "section": "skills",
+      "topic": "claude-skills",
+      "url": "https://github.com/fahniazz/claude-shorts-skills",
+      "description": "Claude Code skills that turn your PC into an animation studio: 3D cartoon story Shorts (three.js + Remotion), word-synced green-screen captions, Minecraft short scripts and multi-agent Minecraft story videos. No AI video generator.",
+      "stars": 483,
+      "created": "2026-11-18T07:33:11Z",
+      "language": "TypeScript",
+      "new": false
+    },
+    {
+      "repo": "blotato/contentskills",
+      "section": "skills",
+      "topic": "claude-skills",
+      "url": "https://github.com/blotato/contentskills",
+      "description": "Content Skills for AI Agents: create videos, edit videos, full video editor, write scripts, 100+ themes & effects, post to social media, and create DM automations to turn views into sales.",
+      "stars": 418,
+      "created": "2026-11-21T17:15:13Z",
+      "language": "JavaScript",
+      "new": false
+    },
+    {
+      "repo": "scrolltide/ai-studio-skill",
+      "section": "skills",
+      "topic": "claude-skills",
+      "url": "https://github.com/scrolltide/ai-studio-skill",
+      "description": "Free Claude skill for websites that move when you scroll: scroll films, layered parallax, self-drawing paths. Built from the real source of Scrolltide builds and checked at scroll checkpoints on desktop and phone.",
+      "stars": 413,
+      "created": "2026-11-23T15:23:25Z",
+      "language": "JavaScript",
+      "new": false
+    },
+    {
+      "repo": "f/family-migration-story",
+      "section": "skills",
+      "topic": "claude-skills",
+      "url": "https://github.com/f/family-migration-story",
+      "description": "Soy ağacından kaynaklı aile tarihi raporu ve Türkçe seslendirmeli göç haritası videosu üreten Claude Code skill'i",
+      "stars": 219,
+      "created": "2026-11-26T14:00:19Z",
+      "language": "Python",
+      "new": false
+    },
+    {
+      "repo": "EnesKeremAYDIN/SeniorMode",
+      "section": "skills",
+      "topic": "claude-skills",
+      "url": "https://github.com/EnesKeremAYDIN/SeniorMode",
+      "description": "Real-world engineering knowledge for AI coding agents.",
+      "stars": 215,
+      "created": "2026-11-26T23:39:40Z",
+      "language": "JavaScript",
+      "new": true
+    },
+    {
+      "repo": "uxpilot-ai/frontend-design-skill",
+      "section": "skills",
+      "topic": "claude-skills",
+      "url": "https://github.com/uxpilot-ai/frontend-design-skill",
+      "description": "Free frontend design skill for Claude Code, Codex and Cursor: designs your UI on a UX Pilot canvas, then builds it in your code",
+      "stars": 206,
+      "created": "2026-11-25T19:40:33Z",
+      "language": null,
+      "new": false
+    },
+    {
+      "repo": "oil-oil/oil-slide",
+      "section": "skills",
+      "topic": "claude-skills",
+      "url": "https://github.com/oil-oil/oil-slide",
+      "description": "AI presentation generator for agents: designs the whole deck as images first, then rebuilds every slide as editable HTML and native PPTX. Also 3:4 Xiaohongshu carousels. 先出整套设计稿，再变成能改字的 PPT。Web app: slide.oiloil.org",
+      "stars": 166,
+      "created": "2026-11-27T17:43:54Z",
+      "language": "Python",
+      "new": false
+    },
+    {
+      "repo": "thebodytheory01-commits/final-round-ai-desktop",
+      "section": "skills",
+      "topic": "claude-skills",
+      "url": "https://github.com/thebodytheory01-commits/final-round-ai-desktop",
+      "description": "Final Round AI Desktop: Real-Time Interview Coaching, Speech Transcription, and Response Suggestions",
+      "stars": 164,
+      "created": "2026-11-26T21:37:37Z",
+      "language": "HTML",
+      "new": false
+    },
+    {
+      "repo": "skillland-io/skills",
+      "section": "skills",
+      "topic": "claude-skills",
+      "url": "https://github.com/skillland-io/skills",
+      "description": "Agent skills that validate, fix and build SKILL.md files with the Skillland validator. For Claude Code, Codex and Cursor.",
+      "stars": 160,
+      "created": "2026-11-25T18:26:37Z",
+      "language": null,
+      "new": false
+    },
+    {
+      "repo": "YudiG12/ganeko-skills",
+      "section": "skills",
+      "topic": "claude-skills",
+      "url": "https://github.com/YudiG12/ganeko-skills",
+      "description": "Atomic Claude Code skills I actually use: install one or all, each does one job",
+      "stars": 121,
+      "created": "2026-11-23T22:38:51Z",
+      "language": "TypeScript",
+      "new": true
+    },
+    {
+      "repo": "EL4CTEO/fast-anything",
+      "section": "skills",
+      "topic": "agent-skills",
+      "url": "https://github.com/EL4CTEO/fast-anything",
+      "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.",
+      "stars": 5311,
+      "created": "2026-11-21T14:40:27Z",
+      "language": "Rust",
+      "new": false
+    },
+    {
+      "repo": "nexu-io/opengame",
+      "section": "skills",
+      "topic": "agent-skills",
+      "url": "https://github.com/nexu-io/opengame",
+      "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
+      "stars": 4516,
+      "created": "2026-11-25T10:35:45Z",
+      "language": "TypeScript",
+      "new": false
+    },
+    {
+      "repo": "DeadInternetStudios/100x-engineer-skill",
+      "section": "skills",
+      "topic": "agent-skills",
+      "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+      "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
+      "stars": 3253,
+      "created": "2026-11-23T11:06:07Z",
+      "language": "JavaScript",
+      "new": false
+    },
+    {
+      "repo": "danielwh2/sprite-stacking",
+      "section": "skills",
+      "topic": "agent-skills",
+      "url": "https://github.com/danielwh2/sprite-stacking",
+      "description": "Agent skill: turn four pixel art views into fake-3D sprites you can spin. Works with Claude Code, Codex, Cursor, OpenCode, Gemini CLI, Pi.",
+      "stars": 1353,
+      "created": "2026-11-20T14:32:43Z",
+      "language": "HTML",
+      "new": false
+    },
+    {
+      "repo": "JimLiu/open-artifact",
+      "section": "skills",
+      "topic": "agent-skills",
+      "url": "https://github.com/JimLiu/open-artifact",
+      "description": "Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export slides, UI designs, design systems, whiteboards, sheets, dashboards, docs, and motion.",
+      "stars": 865,
+      "created": "2026-11-17T02:25:25Z",
+      "language": "TypeScript",
+      "new": false
+    },
+    {
+      "repo": "Moh4696/inkworks-skill",
+      "section": "skills",
+      "topic": "agent-skills",
+      "url": "https://github.com/Moh4696/inkworks-skill",
+      "description": "Inkworks: an agent skill for interactive 3D how-it-works pages drawn like an engineering sheet.",
+      "stars": 743,
+      "created": "2026-11-25T09:26:33Z",
+      "language": "JavaScript",
+      "new": false
+    },
+    {
+      "repo": "SamuelZ12/research-sources",
+      "section": "skills",
+      "topic": "agent-skills",
+      "url": "https://github.com/SamuelZ12/research-sources",
+      "description": "Lets AI agents read what web search misses on X, Reddit and more",
+      "stars": 697,
+      "created": "2026-11-20T19:03:35Z",
+      "language": "Python",
+      "new": false
+    },
+    {
+      "repo": "erkamyaman/rea-games",
+      "section": "skills",
+      "topic": "agent-skills",
+      "url": "https://github.com/erkamyaman/rea-games",
+      "description": "Reverse-engineer any game, rebuild it in any engine (web, Rust, Godot) and prove the rebuild plays the same, frame by frame. Behavior specs in the open GAME.md format.",
+      "stars": 625,
+      "created": "2026-11-25T06:44:20Z",
+      "language": "JavaScript",
+      "new": false
+    },
+    {
+      "repo": "mocasus/unprompted",
+      "section": "skills",
+      "topic": "agent-skills",
+      "url": "https://github.com/mocasus/unprompted",
+      "description": "Universal anti-slop web design skill, rules, reference tokens, and automated UI linter for AI coding agents",
+      "stars": 500,
+      "created": "2026-11-29T15:09:21Z",
+      "language": "JavaScript",
+      "new": true
+    },
+    {
+      "repo": "lukendeasy/open-diagram",
+      "section": "skills",
+      "topic": "agent-skills",
+      "url": "https://github.com/lukendeasy/open-diagram",
+      "description": "Python building blocks for dense architecture diagrams that check their own layout",
+      "stars": 450,
+      "created": "2026-11-18T17:34:59Z",
+      "language": "Python",
+      "new": false
+    },
+    {
+      "repo": "EL4CTEO/fast-anything",
+      "section": "mcp",
+      "topic": "mcp-server",
+      "url": "https://github.com/EL4CTEO/fast-anything",
+      "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.",
+      "stars": 5311,
+      "created": "2026-11-21T14:40:27Z",
+      "language": "Rust",
+      "new": false
+    },
+    {
+      "repo": "gary23w/f-ck_data_brokers",
+      "section": "mcp",
+      "topic": "mcp-server",
+      "url": "https://github.com/gary23w/f-ck_data_brokers",
+      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+      "stars": 3616,
+      "created": "2026-11-26T17:53:07Z",
+      "language": "Python",
+      "new": false
+    },
+    {
+      "repo": "INK-Q/agy-fast",
+      "section": "mcp",
+      "topic": "mcp-server",
+      "url": "https://github.com/INK-Q/agy-fast",
+      "description": "Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs.",
+      "stars": 3089,
+      "created": "2026-11-19T04:58:46Z",
+      "language": "TypeScript",
+      "new": false
+    },
+    {
+      "repo": "chanke17/KuroCat",
+      "section": "mcp",
+      "topic": "mcp-server",
+      "url": "https://github.com/chanke17/KuroCat",
+      "description": "KuroCat — Free open-source native desktop cat pet & OBS overlay (Bongo Cat alternative, Swift/C++, 802 KB)｜开源免费原生桌面萌猫（全平台 macOS·Win·Linux·UOS / 2.5D转头捕猎 / 数位板 / OBS透明绿幕 / 在线皮肤工坊 / 零按键上传）",
+      "stars": 944,
+      "created": "2026-11-23T01:06:18Z",
+      "language": "C++",
+      "new": false
+    },
+    {
+      "repo": "sresarehumantoo/ARTEX-CC",
+      "section": "mcp",
+      "topic": "mcp-server",
+      "url": "https://github.com/sresarehumantoo/ARTEX-CC",
+      "description": "Autonomous penetration testing platform for Claude Code. 71 MCP tools, dual-graph architecture, multi-instance coordination, web UI, recording proxy, and evidence capture.",
+      "stars": 416,
+      "created": "2026-11-21T15:59:34Z",
+      "language": "Go",
+      "new": false
+    },
+    {
+      "repo": "zou172866/Antigravity-agy-dart",
+      "section": "mcp",
+      "topic": "mcp-server",
+      "url": "https://github.com/zou172866/Antigravity-agy-dart",
+      "description": "Google Antigravity plugin that improves cache hits, keeps cache warm automatically, protects context quota, shows live context usage, rescues crashed sessions, and saves tokens.",
+      "stars": 295,
+      "created": "2026-11-20T12:39:45Z",
+      "language": "JavaScript",
+      "new": false
+    },
+    {
+      "repo": "EnesKeremAYDIN/SeniorMode",
+      "section": "mcp",
+      "topic": "mcp-server",
+      "url": "https://github.com/EnesKeremAYDIN/SeniorMode",
+      "description": "Real-world engineering knowledge for AI coding agents.",
+      "stars": 215,
+      "created": "2026-11-26T23:39:40Z",
+      "language": "JavaScript",
+      "new": false
+    },
+    {
+      "repo": "w1ccc/sap-data-mcp",
+      "section": "mcp",
+      "topic": "mcp-server",
+      "url": "https://github.com/w1ccc/sap-data-mcp",
+      "description": "Read-only MCP servers that let AI assistants query SAP S/4HANA through RFC/BAPI, private-cloud OData and public-cloud released APIs. Every call audited; credentials stay local.",
+      "stars": 202,
+      "created": "2026-11-20T15:15:23Z",
+      "language": "Python",
+      "new": false
+    },
+    {
+      "repo": "runeBl4z3/seedance-2-5-api-sdk",
+      "section": "mcp",
+      "topic": "mcp-server",
+      "url": "https://github.com/runeBl4z3/seedance-2-5-api-sdk",
+      "description": "Python SDK for Seedance and Flash: text/image-to-video, references, edit, extend, native 4K",
+      "stars": 165,
+      "created": "2026-11-26T23:46:43Z",
+      "language": "HTML",
+      "new": false
+    },
+    {
+      "repo": "lifan-builds/poe2brain",
+      "section": "mcp",
+      "topic": "mcp-server",
+      "url": "https://github.com/lifan-builds/poe2brain",
+      "description": "Agent-native Path of Exile 2 (0.5.5) intelligence engine & live web workbench: headless LuaJIT PoB2 dewatering, 353 sleeper builds, Trade2 upgrades, crafting EV & 2AM filters (45 CLI+MCP tools, GPL-3.0)",
+      "stars": 162,
+      "created": "2026-11-25T19:34:41Z",
+      "language": "Python",
+      "new": false
+    },
+    {
+      "repo": "INK-Q/agy-fast",
+      "section": "agents",
+      "topic": "coding-agent",
+      "url": "https://github.com/INK-Q/agy-fast",
+      "description": "Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs.",
+      "stars": 3089,
+      "created": "2026-11-19T04:58:46Z",
+      "language": "TypeScript",
+      "new": false
+    },
+    {
+      "repo": "JimLiu/open-artifact",
+      "section": "agents",
+      "topic": "coding-agent",
+      "url": "https://github.com/JimLiu/open-artifact",
+      "description": "Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export slides, UI designs, design systems, whiteboards, sheets, dashboards, docs, and motion.",
+      "stars": 865,
+      "created": "2026-11-17T02:25:25Z",
+      "language": "TypeScript",
+      "new": false
+    },
+    {
+      "repo": "w01fb0ss/PiBot",
+      "section": "agents",
+      "topic": "coding-agent",
+      "url": "https://github.com/w01fb0ss/PiBot",
+      "description": "Open-source, local-first AI agent team for your desktop: multi-agent group chats, computer use, browser, MCP, routines and approvals. macOS, Windows, Linux + Android. Built on pi.",
+      "stars": 781,
+      "created": "2026-11-21T06:54:24Z",
+      "language": "TypeScript",
+      "new": false
+    },
+    {
+      "repo": "mansuraahmaf-rgb/telegram-tech-news-autopilot",
+      "section": "agents",
+      "topic": "coding-agent",
+      "url": "https://github.com/mansuraahmaf-rgb/telegram-tech-news-autopilot",
+      "description": "Community-driven Telegram news autopilot with AI rewriting, fact checks, dedupes and easy setup",
+      "stars": 164,
+      "created": "2026-11-27T00:34:48Z",
+      "language": "HTML",
+      "new": false
+    },
+    {
+      "repo": "duzhenxun/pop-agent",
+      "section": "agents",
+      "topic": "coding-agent",
+      "url": "https://github.com/duzhenxun/pop-agent",
+      "description": "PopAgent local web UI for your coding agents: watch the reasoning stream, cut in with a correction mid-turn, manage models and tools. Works with pi, Codex, Claude Code, OpenCode and DSH. Sessions stay the engine's own files — no database, no account.",
+      "stars": 163,
+      "created": "2026-11-23T18:46:31Z",
+      "language": "TypeScript",
+      "new": false
+    },
+    {
+      "repo": "andrewngcanton-gif/MCP-SuperAssistant-G",
+      "section": "agents",
+      "topic": "coding-agent",
+      "url": "https://github.com/andrewngcanton-gif/MCP-SuperAssistant-G",
+      "description": "Turn Gemini Web & Google AI Studio into a local coding agent via MCP — read/edit local projects, run commands, and loop tool calls automatically. Enhanced MCP SuperAssistant fork with WebCodex & RTK support.",
+      "stars": 136,
+      "created": "2026-11-25T00:19:47Z",
+      "language": "TypeScript",
+      "new": false
+    },
+    {
+      "repo": "nagisanzenin/nonhuman",
+      "section": "agents",
+      "topic": "coding-agent",
+      "url": "https://github.com/nagisanzenin/nonhuman",
+      "description": "Agent-first coding mode for any coding agent: -18% billed tokens on Claude Opus 5.5 and -23% on Gemini 4 Neon XHigh (16/16 SWE-Bench Pro, zero security loss, pre-registered).",
+      "stars": 125,
+      "created": "2026-11-24T06:20:47Z",
+      "language": "Python",
+      "new": false
+    },
+    {
+      "repo": "zds-xiaoxin/stardust",
+      "section": "agents",
+      "topic": "coding-agent",
+      "url": "https://github.com/zds-xiaoxin/stardust",
+      "description": "星尘 Agent — 中文 AI Agent 桌面工作台 / Stardust Agent — a desktop workbench for AI coding agents",
+      "stars": 75,
+      "created": "2026-11-25T12:17:04Z",
+      "language": "TypeScript",
+      "new": false
+    },
+    {
+      "repo": "cunninghamcard-bit/gemini-workspace",
+      "section": "agents",
+      "topic": "coding-agent",
+      "url": "https://github.com/cunninghamcard-bit/gemini-workspace",
+      "description": "Gemini Web AGY MCP server with OAuth 2.1, deterministic local tools, Code Mode, and Skills",
+      "stars": 63,
+      "created": "2026-11-18T03:35:48Z",
+      "language": "TypeScript",
+      "new": false
+    },
+    {
+      "repo": "heurica-labs/anvil",
+      "section": "agents",
+      "topic": "coding-agent",
+      "url": "https://github.com/heurica-labs/anvil",
+      "description": "The coding agent that gets there first. Native macOS, 5x faster and 12x cheaper than opencode on the same model. Works with almost any model.",
+      "stars": 52,
+      "created": "2026-11-21T19:09:55Z",
+      "language": "Swift",
+      "new": false
+    },
+    {
+      "repo": "EL4CTEO/fast-anything",
+      "section": "automation",
+      "topic": "ai-agents",
+      "url": "https://github.com/EL4CTEO/fast-anything",
+      "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.",
+      "stars": 5311,
+      "created": "2026-11-21T14:40:27Z",
+      "language": "Rust",
+      "new": false
+    },
+    {
+      "repo": "nexu-io/opengame",
+      "section": "automation",
+      "topic": "ai-agents",
+      "url": "https://github.com/nexu-io/opengame",
+      "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
+      "stars": 4516,
+      "created": "2026-11-25T10:35:45Z",
+      "language": "TypeScript",
+      "new": false
+    },
+    {
+      "repo": "DeadInternetStudios/100x-engineer-skill",
+      "section": "automation",
+      "topic": "ai-agents",
+      "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+      "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
+      "stars": 3253,
+      "created": "2026-11-23T11:06:07Z",
+      "language": "JavaScript",
+      "new": false
+    },
+    {
+      "repo": "clipy-recorder/clipy",
+      "section": "automation",
+      "topic": "ai-agents",
+      "url": "https://github.com/clipy-recorder/clipy",
+      "description": "The AI-native screen recorder. Record your screen and talk; the people you share it with and your AI agents both get it.",
+      "stars": 1826,
+      "created": "2026-11-22T16:08:49Z",
+      "language": "Rust",
+      "new": false
+    },
+    {
+      "repo": "erkamyaman/safe-anything",
+      "section": "automation",
+      "topic": "ai-agents",
+      "url": "https://github.com/erkamyaman/safe-anything",
+      "description": "Find the holes before someone else does. A security reviewer for your code and your AI agent: 110 rules · 9 languages · 15 lockfile formats · MCP server, Claude Code plugin and GitHub Action. 100% Rust.",
+      "stars": 954,
+      "created": "2026-11-22T16:44:10Z",
+      "language": "Rust",
+      "new": false
+    },
+    {
+      "repo": "JimLiu/open-artifact",
+      "section": "automation",
+      "topic": "ai-agents",
+      "url": "https://github.com/JimLiu/open-artifact",
+      "description": "Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export slides, UI designs, design systems, whiteboards, sheets, dashboards, docs, and motion.",
+      "stars": 865,
+      "created": "2026-11-17T02:25:25Z",
+      "language": "TypeScript",
+      "new": false
+    },
+    {
+      "repo": "w01fb0ss/PiBot",
+      "section": "automation",
+      "topic": "ai-agents",
+      "url": "https://github.com/w01fb0ss/PiBot",
+      "description": "Open-source, local-first AI agent team for your desktop: multi-agent group chats, computer use, browser, MCP, routines and approvals. macOS, Windows, Linux + Android. Built on pi.",
+      "stars": 781,
+      "created": "2026-11-21T06:54:24Z",
+      "language": "TypeScript",
+      "new": false
+    },
+    {
+      "repo": "Developing-Gamer/agent-sim",
+      "section": "automation",
+      "topic": "ai-agents",
+      "url": "https://github.com/Developing-Gamer/agent-sim",
+      "description": "iOS simulators for AI agents, on Linux VMs (No GPU).",
+      "stars": 674,
+      "created": "2026-11-21T20:26:12Z",
+      "language": "Rust",
+      "new": false
+    },
+    {
+      "repo": "hovocope135-tech/DSH-projects",
+      "section": "automation",
+      "topic": "ai-agents",
+      "url": "https://github.com/hovocope135-tech/DSH-projects",
+      "description": "探索人与 AI 的最佳协作方式 · Exploring the best way for people and AI to work together. DSH-projects is an open-source plugin for DeepSeek Harness: state a goal in one sentence, it asks what is unclear, runs the tasks in parallel, and brings finished work back to you.",
+      "stars": 621,
+      "created": "2026-11-17T07:42:18Z",
+      "language": "JavaScript",
+      "new": false
+    },
+    {
+      "repo": "sherwinvishesh/clara",
+      "section": "automation",
+      "topic": "ai-agents",
+      "url": "https://github.com/sherwinvishesh/clara",
+      "description": "Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.",
+      "stars": 549,
+      "created": "2026-11-26T23:46:06Z",
+      "language": "TypeScript",
+      "new": true
+    },
+    {
+      "repo": "spatie/laravel-suspicious-login",
+      "section": "laravel",
+      "topic": "laravel",
+      "url": "https://github.com/spatie/laravel-suspicious-login",
+      "description": "Detect suspicious logins in your Laravel app",
+      "stars": 87,
+      "created": "2026-11-17T12:04:48Z",
+      "language": "PHP",
+      "new": false
+    },
+    {
+      "repo": "andylizf/open-daytona",
+      "section": "agents",
+      "track": "t3",
+      "topic": "agent-sandbox",
+      "url": "https://github.com/andylizf/open-daytona",
+      "description": "Self-hosted sandboxes for agent RL on Slurm clusters: rootless gVisor, no Docker, no root, driven by the unmodified Daytona Python SDK.",
+      "stars": 140,
+      "created": "2026-11-29T00:21:53Z",
+      "language": "Python",
+      "new": true
+    }
+  ]
+}
