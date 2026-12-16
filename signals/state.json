@@ -2,63 +2,63 @@
   "awesome": {
     "hesreallyhim/awesome-claude-code": {
       "sha": "1c88da78767b4ae664e76861b7afc17a2754d4d4",
-      "date": "2026-12-16T00:26:57.102Z"
+      "date": "2026-12-16T15:26:34.082Z"
     },
     "jqueryscript/awesome-claude-code": {
       "sha": "4d0db41e85da437e354a8efcac6e8201d3b187d0",
-      "date": "2026-12-16T00:26:57.434Z"
+      "date": "2026-12-16T15:26:34.338Z"
     },
     "ComposioHQ/awesome-claude-skills": {
       "sha": "be2a406907dbc61b73e6827ded415c96139d13a2",
-      "date": "2026-12-16T00:26:57.748Z"
+      "date": "2026-12-16T15:26:34.580Z"
     },
     "travisvn/awesome-claude-skills": {
       "sha": "1da55aa810f206d3fe2005e7e3989b15a275d942",
-      "date": "2026-12-16T00:26:58.072Z"
+      "date": "2026-12-16T15:26:34.827Z"
     },
     "VoltAgent/awesome-agent-skills": {
       "sha": "a6f9992ceaef05841a9b92e6849d90004a61710c",
-      "date": "2026-12-16T00:26:58.442Z"
+      "date": "2026-12-16T15:26:35.290Z"
     },
     "VoltAgent/awesome-claude-code-subagents": {
       "sha": "408d3c9eee2d0c75c12a3abb5de29e53c2ca6b9e",
-      "date": "2026-12-16T00:26:58.785Z"
+      "date": "2026-12-16T15:26:35.574Z"
     },
     "punkpeye/awesome-mcp-servers": {
       "sha": "f225f117f92626e6b7d5d2912746d9269e3d037b",
-      "date": "2026-12-16T00:26:59.110Z"
+      "date": "2026-12-16T15:26:35.814Z"
     },
     "wong2/awesome-mcp-servers": {
       "sha": "39eb1d76d76e562657f3c657266a504cea159e23",
-      "date": "2026-12-16T00:26:59.395Z"
+      "date": "2026-12-16T15:26:36.076Z"
     },
     "appcypher/awesome-mcp-servers": {
       "sha": "280218b4bba97a49facf929f8012dec5e30384b6",
-      "date": "2026-12-16T00:26:59.694Z"
+      "date": "2026-12-16T15:26:36.331Z"
     },
     "e2b-dev/awesome-ai-agents": {
       "sha": "9596ab1e69fbbb6c95291141c8dab5c181083216",
-      "date": "2026-12-16T00:27:00.307Z"
+      "date": "2026-12-16T15:26:36.888Z"
     },
     "Shubhamsaboo/awesome-llm-apps": {
       "sha": "6c16b23f1bacd0fdf240bb5141ef45e59e82c306",
-      "date": "2026-12-16T00:27:00.635Z"
+      "date": "2026-12-16T15:26:37.173Z"
     },
     "github/awesome-copilot": {
       "sha": "5269f7ea2d6c3a9bfda5ed878b6726cf509121fd",
-      "date": "2026-12-16T00:27:01.081Z"
+      "date": "2026-12-16T15:26:37.451Z"
     },
     "VoltAgent/official-mcp-servers": {
       "sha": "3964a7030860613df3550c6c58974ea10615498f",
-      "date": "2026-12-16T00:26:59.997Z"
+      "date": "2026-12-16T15:26:36.636Z"
     },
     "Picrew/awesome-agent-harness": {
       "sha": "1ae44c112978de3fdaaad5d199cb3ce8580e44f3",
-      "date": "2026-12-16T00:27:01.420Z"
+      "date": "2026-12-16T15:26:37.712Z"
     },
     "AutoJunjie/awesome-agent-harness": {
       "sha": "1e3f26371ec1a765efe0268b1e63374bee2aaa04",
-      "date": "2026-12-16T00:27:01.743Z"
+      "date": "2026-12-16T15:26:37.941Z"
     }
   },
   "releases": {
@@ -72,8 +72,8 @@
     "cline/cline": "v4.1.28",
     "microsoft/playwright-mcp": "v0.0.87",
     "github/github-mcp-server": "v2.3.0",
-    "upstash/context7": "@upstash/context7-mcp@4.9.11",
-    "laravel/framework": "v13.47.0",
+    "upstash/context7": "@upstash/context7-mcp@4.9.13",
+    "laravel/framework": "v13.48.0",
     "laravel/boost": "v2.11.1",
     "laravel/ai": "v1.6.0",
     "laravel/mcp": "v1.4.0",
@@ -84,7 +84,7 @@
     "tailwindlabs/tailwindcss": "v4.3.5",
     "microsoft/playwright": "v1.66.0",
     "github/spec-kit": "v1.5.1",
-    "n8n-io/n8n": "n8n@3.7.0",
+    "n8n-io/n8n": "n8n@3.7.1",
     "ollama/ollama": "v0.40.22",
     "vercel/ai": "ai@7.1.7",
     "docker/compose": "v5.8.1",
@@ -94,17 +94,17 @@
     "coleam00/Archon": "v0.19.0",
     "Chorus-AIDLC/Chorus": "v0.24.1",
     "awslabs/aidlc-workflows": "v2.12.0",
-    "UKGovernmentBEIS/inspect_ai": "0.3.297",
+    "UKGovernmentBEIS/inspect_ai": "0.3.298",
     "OpenHands/OpenHands": "v1.54.0",
     "e2b-dev/E2B": "v0.1.4",
     "kubernetes-sigs/agent-sandbox": "v1.0.14",
-    "multica-ai/multica": "v0.16.0",
+    "multica-ai/multica": "v0.16.1",
     "paperclipai/paperclip": "v2026.1214.0",
     "bmad-code-org/BMAD-METHOD": "v7.2.1",
     "langfuse/langfuse": "v4.99.0",
     "TencentCloud/CubeSandbox": "v0.9.0",
     "superradcompany/microsandbox": "v0.8.5",
-    "NVIDIA/OpenShell": "v0.1.12",
+    "NVIDIA/OpenShell": "v0.1.13",
     "earendil-works/pi": "v1.10.0",
     "agent-substrate/substrate": "v1.1.0"
   },
@@ -458,6 +458,9 @@
     "adam0307a/freemux": "2026-12-16",
     "snowfluke/snowgate": "2026-12-16",
     "montimazumder14-del/coregold-usdt-vcc-mckinsey-12t-ai-economy-34b-ai-coding-tools-finops-guide": "2026-12-16",
-    "future-agi/omega": "2026-12-16"
+    "future-agi/omega": "2026-12-16",
+    "PHUMWIWAT/3d-inflate": "2026-12-16",
+    "daugf2527/maiyulao-cad": "2026-12-16",
+    "uclanlp/Awesome-Visual-Tool-Use-Agent": "2026-12-16"
   }
 }

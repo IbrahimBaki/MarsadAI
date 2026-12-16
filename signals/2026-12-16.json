@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "generated": "2026-12-16T00:26:56.761Z",
+  "generated": "2026-12-16T15:26:33.773Z",
   "awesome": [],
   "releases": [
     {
@@ -112,29 +112,74 @@
       "tag": "v4.99.0",
       "previous": "v4.98.0",
       "url": "https://github.com/langfuse/langfuse/releases/tag/v4.99.0"
+    },
+    {
+      "repo": "upstash/context7",
+      "section": "mcp",
+      "tag": "@upstash/context7-mcp@4.9.13",
+      "previous": "@upstash/context7-mcp@4.9.11",
+      "url": "https://github.com/upstash/context7/releases/tag/%40upstash%2Fcontext7-mcp%404.9.13"
+    },
+    {
+      "repo": "laravel/framework",
+      "section": "laravel",
+      "tag": "v13.48.0",
+      "previous": "v13.47.0",
+      "url": "https://github.com/laravel/framework/releases/tag/v13.48.0"
+    },
+    {
+      "repo": "n8n-io/n8n",
+      "section": "automation",
+      "tag": "n8n@3.7.1",
+      "previous": "n8n@3.7.0",
+      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.7.1"
+    },
+    {
+      "repo": "UKGovernmentBEIS/inspect_ai",
+      "section": "agents",
+      "track": "t3",
+      "tag": "0.3.298",
+      "previous": "0.3.297",
+      "url": "https://github.com/UKGovernmentBEIS/inspect_ai/releases/tag/0.3.298"
+    },
+    {
+      "repo": "multica-ai/multica",
+      "section": "agents",
+      "track": "t3",
+      "tag": "v0.16.1",
+      "previous": "v0.16.0",
+      "url": "https://github.com/multica-ai/multica/releases/tag/v0.16.1"
+    },
+    {
+      "repo": "NVIDIA/OpenShell",
+      "section": "agents",
+      "track": "t3",
+      "tag": "v0.1.13",
+      "previous": "v0.1.12",
+      "url": "https://github.com/NVIDIA/OpenShell/releases/tag/v0.1.13"
     }
   ],
   "trending": [
-    {
-      "repo": "erkamyaman/sleepytoken",
-      "section": "skills",
-      "topic": "claude-code",
-      "url": "https://github.com/erkamyaman/sleepytoken",
-      "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
-      "stars": 1832,
-      "created": "2026-12-08T11:07:44Z",
-      "language": "Rust",
-      "new": false
-    },
     {
       "repo": "doorlessai/explainer-video",
       "section": "skills",
       "topic": "claude-code",
       "url": "https://github.com/doorlessai/explainer-video",
       "description": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
-      "stars": 1806,
+      "stars": 2446,
       "created": "2026-12-06T11:32:02Z",
       "language": "HTML",
+      "new": false
+    },
+    {
+      "repo": "erkamyaman/sleepytoken",
+      "section": "skills",
+      "topic": "claude-code",
+      "url": "https://github.com/erkamyaman/sleepytoken",
+      "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
+      "stars": 1954,
+      "created": "2026-12-08T11:07:44Z",
+      "language": "Rust",
       "new": false
     },
     {
@@ -143,7 +188,7 @@
       "topic": "claude-code",
       "url": "https://github.com/EL4CTEO/rust-blender-mcp",
       "description": "Blender MCP, in Rust. 20x faster tool calls.",
-      "stars": 1516,
+      "stars": 1538,
       "created": "2026-12-03T19:33:16Z",
       "language": "Rust",
       "new": false
@@ -154,7 +199,7 @@
       "topic": "claude-code",
       "url": "https://github.com/NVlabs/nanolize",
       "description": "Rewrite any repo into a nano one. https://discord.com/invite/dfVuTAB4GD",
-      "stars": 1349,
+      "stars": 1375,
       "created": "2026-12-04T16:03:58Z",
       "language": "Python",
       "new": false
@@ -165,7 +210,7 @@
       "topic": "claude-code",
       "url": "https://github.com/papapitufo/atlas",
       "description": "Claude Code plugin: see a codebase as nested boxes, and what changed",
-      "stars": 859,
+      "stars": 876,
       "created": "2026-12-07T16:42:54Z",
       "language": "JavaScript",
       "new": false
@@ -176,7 +221,7 @@
       "topic": "claude-code",
       "url": "https://github.com/hejingzhouai/geminidock",
       "description": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI",
-      "stars": 802,
+      "stars": 831,
       "created": "2026-12-12T03:51:51Z",
       "language": "Python",
       "new": false
@@ -187,19 +232,8 @@
       "topic": "claude-code",
       "url": "https://github.com/JJordan0C/owlr-ai",
       "description": "Watch Claude Code and Codex edit your code live in VS Code: every edit replayed, one group per prompt.",
-      "stars": 585,
+      "stars": 674,
       "created": "2026-12-07T18:09:18Z",
-      "language": "Rust",
-      "new": true
-    },
-    {
-      "repo": "agnogad/ohmyrust",
-      "section": "skills",
-      "topic": "claude-code",
-      "url": "https://github.com/agnogad/ohmyrust",
-      "description": "AI coding agent skill & zero-dep CLI toolkit for Rust build caching, fast iteration, strict Clippy lints, GPU GUI (rune), and verified porting.",
-      "stars": 553,
-      "created": "2026-12-05T20:30:32Z",
       "language": "Rust",
       "new": false
     },
@@ -209,7 +243,7 @@
       "topic": "claude-code",
       "url": "https://github.com/Intelfy-Co/virality-skills",
       "description": "Agent skills for making games people click on, built on Intelfy's free game data API. First up: Roblox thumbnails and icons from what the top games in your niche do.",
-      "stars": 549,
+      "stars": 562,
       "created": "2026-12-11T05:19:36Z",
       "language": "Python",
       "new": false
@@ -220,9 +254,20 @@
       "topic": "claude-code",
       "url": "https://github.com/sakuraoxo-clio/weiyu-vibevideo-skills",
       "description": "喂鱼的 AI 剪辑 Skills，单月涨粉6w：人后大字 + 圆窗关系图（Claude Code / Codex），个人免费，禁止商用 CC BY-NC-SA 4.0",
-      "stars": 546,
+      "stars": 558,
       "created": "2026-12-05T17:10:52Z",
       "language": "TypeScript",
+      "new": false
+    },
+    {
+      "repo": "agnogad/ohmyrust",
+      "section": "skills",
+      "topic": "claude-code",
+      "url": "https://github.com/agnogad/ohmyrust",
+      "description": "AI coding agent skill & zero-dep CLI toolkit for Rust build caching, fast iteration, strict Clippy lints, GPU GUI (rune), and verified porting.",
+      "stars": 557,
+      "created": "2026-12-05T20:30:32Z",
+      "language": "Rust",
       "new": false
     },
     {
@@ -231,7 +276,7 @@
       "topic": "claude-skills",
       "url": "https://github.com/doorlessai/explainer-video",
       "description": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
-      "stars": 1806,
+      "stars": 2446,
       "created": "2026-12-06T11:32:02Z",
       "language": "HTML",
       "new": false
@@ -253,7 +298,7 @@
       "topic": "claude-skills",
       "url": "https://github.com/Eas00000n/persona-loop",
       "description": "把 AI 角色人设调到「像人在说话」的 skill：生成几百条样本 → agent 盲审 → 改人设 → 循环。Tune an AI character's persona until it sounds human.",
-      "stars": 185,
+      "stars": 188,
       "created": "2026-12-06T09:39:11Z",
       "language": "Python",
       "new": false
@@ -264,7 +309,7 @@
       "topic": "claude-skills",
       "url": "https://github.com/michaelrubloff/splat-walkthrough",
       "description": "Direct your gaussian splat into a completely controllable video. A free skill for Claude Code and other AI coding agents, rendering with Remotion, HyperFrames or PlayCanvas.",
-      "stars": 167,
+      "stars": 169,
       "created": "2026-12-03T17:30:47Z",
       "language": "TypeScript",
       "new": false
@@ -275,7 +320,7 @@
       "topic": "claude-skills",
       "url": "https://github.com/yoorrard/hangeul-gosu",
       "description": "한글(HWPX) 문서를 AI로 제작하고 점검하는 오픈소스 도구. 보고서·계획서·제안서·안내문의 표·도식·그래프를 한글 표와 도형으로 그리고, 쪽을 아래까지 채우고, 문장·수치·개인정보를 점검합니다. Claude 스킬, ChatGPT·Gemini·MCP 지원",
-      "stars": 163,
+      "stars": 165,
       "created": "2026-12-06T13:43:54Z",
       "language": "Python",
       "new": false
@@ -303,6 +348,17 @@
       "new": false
     },
     {
+      "repo": "WinkLore/cartoon-shorts-kit",
+      "section": "skills",
+      "topic": "claude-skills",
+      "url": "https://github.com/WinkLore/cartoon-shorts-kit",
+      "description": "Free Claude Code skill for vertical animated shorts: flat 2D characters in a painted 3D world, built with three.js + Remotion. Example scene, character kit and PASS/FAIL checkers.",
+      "stars": 110,
+      "created": "2026-12-12T18:06:27Z",
+      "language": "TypeScript",
+      "new": false
+    },
+    {
       "repo": "shihaanhussain/odysseus",
       "section": "skills",
       "topic": "claude-skills",
@@ -314,25 +370,14 @@
       "new": false
     },
     {
-      "repo": "WinkLore/cartoon-shorts-kit",
+      "repo": "PHUMWIWAT/3d-inflate",
       "section": "skills",
       "topic": "claude-skills",
-      "url": "https://github.com/WinkLore/cartoon-shorts-kit",
-      "description": "Free Claude Code skill for vertical animated shorts: flat 2D characters in a painted 3D world, built with three.js + Remotion. Example scene, character kit and PASS/FAIL checkers.",
-      "stars": 92,
-      "created": "2026-12-12T18:06:27Z",
-      "language": "TypeScript",
-      "new": true
-    },
-    {
-      "repo": "Priyanshu-byte-coder/contributor-magnet",
-      "section": "skills",
-      "topic": "claude-skills",
-      "url": "https://github.com/Priyanshu-byte-coder/contributor-magnet",
-      "description": "Ten agent skills that turn a quiet repo into one people contribute to: audit score, docs, contributor bots, good first issues, 50+ open source programs, PR review at scale",
-      "stars": 78,
-      "created": "2026-12-03T18:49:10Z",
-      "language": "JavaScript",
+      "url": "https://github.com/PHUMWIWAT/3d-inflate",
+      "description": "AI agent skill (SKILL.md) that turns PNG images and procedural or AI-generated models into low-poly, game-ready FiveM / GTA V props: Blender + Sollumz export, animation, PBR materials and particle effects.",
+      "stars": 80,
+      "created": "2026-12-07T01:40:16Z",
+      "language": "Python",
       "new": true
     },
     {
@@ -341,7 +386,7 @@
       "topic": "agent-skills",
       "url": "https://github.com/Misakago/langcore-live2d-studio",
       "description": "LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台",
-      "stars": 3441,
+      "stars": 3518,
       "created": "2026-12-09T12:17:22Z",
       "language": "TypeScript",
       "new": false
@@ -352,7 +397,7 @@
       "topic": "agent-skills",
       "url": "https://github.com/doorlessai/explainer-video",
       "description": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
-      "stars": 1806,
+      "stars": 2446,
       "created": "2026-12-06T11:32:02Z",
       "language": "HTML",
       "new": false
@@ -363,7 +408,7 @@
       "topic": "agent-skills",
       "url": "https://github.com/maobao-ai/banana3-25d-parallax",
       "description": "Turn ONE flat image into a 60fps 2.5D parallax reel with Nano Banana 3 native RGBA layers, Original Pixel Grafting (SSIM-verified), 6.3x multiprocess renderer & 5 camera presets.",
-      "stars": 1293,
+      "stars": 1315,
       "created": "2026-12-09T16:31:18Z",
       "language": "Python",
       "new": false
@@ -374,7 +419,7 @@
       "topic": "agent-skills",
       "url": "https://github.com/Jaksenc/icon-design",
       "description": "One icon skill for Claude Code, Codex, and Cursor. Match your app's icons or draw crisp custom sets from scratch.",
-      "stars": 874,
+      "stars": 892,
       "created": "2026-12-09T23:07:50Z",
       "language": "Python",
       "new": false
@@ -385,7 +430,7 @@
       "topic": "agent-skills",
       "url": "https://github.com/O2eg/prompt-and-agent-engineering",
       "description": "A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with specs, project instructions, and code review.",
-      "stars": 769,
+      "stars": 826,
       "created": "2026-12-10T21:52:25Z",
       "language": "Python",
       "new": false
@@ -396,7 +441,7 @@
       "topic": "agent-skills",
       "url": "https://github.com/Intelfy-Co/virality-skills",
       "description": "Agent skills for making games people click on, built on Intelfy's free game data API. First up: Roblox thumbnails and icons from what the top games in your niche do.",
-      "stars": 549,
+      "stars": 562,
       "created": "2026-12-11T05:19:36Z",
       "language": "Python",
       "new": false
@@ -407,20 +452,9 @@
       "topic": "agent-skills",
       "url": "https://github.com/boracomet/go-anything",
       "description": "Rewrite your app in Go, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Rust, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
-      "stars": 498,
+      "stars": 501,
       "created": "2026-12-02T15:53:40Z",
       "language": "Go",
-      "new": false
-    },
-    {
-      "repo": "Jonnyhlkw/muse-xkit",
-      "section": "skills",
-      "topic": "agent-skills",
-      "url": "https://github.com/Jonnyhlkw/muse-xkit",
-      "description": "Free, login-free X toolkit for AI agents: read posts & comments, search X in 5 languages, track trends & hot lists. No API key, no cookies — Python stdlib only.",
-      "stars": 378,
-      "created": "2026-12-10T06:37:54Z",
-      "language": "Python",
       "new": false
     },
     {
@@ -429,10 +463,21 @@
       "topic": "agent-skills",
       "url": "https://github.com/flowith-ai/awesome-gpt-6.3-astra",
       "description": "2,908 things people made with GPT-6.3 Astra on X, with covers, MP4s and how they were made, plus 46 resources. Updated as new works appear. Agents can search it with the included skill.",
-      "stars": 374,
+      "stars": 472,
       "created": "2026-12-12T02:31:50Z",
       "language": "JavaScript",
-      "new": true
+      "new": false
+    },
+    {
+      "repo": "Jonnyhlkw/muse-xkit",
+      "section": "skills",
+      "topic": "agent-skills",
+      "url": "https://github.com/Jonnyhlkw/muse-xkit",
+      "description": "Free, login-free X toolkit for AI agents: read posts & comments, search X in 5 languages, track trends & hot lists. No API key, no cookies — Python stdlib only.",
+      "stars": 386,
+      "created": "2026-12-10T06:37:54Z",
+      "language": "Python",
+      "new": false
     },
     {
       "repo": "DrCintas/quantum-safe",
@@ -440,7 +485,7 @@
       "topic": "agent-skills",
       "url": "https://github.com/DrCintas/quantum-safe",
       "description": "Agent skill that migrates any codebase to post-quantum cryptography (hybrid ML-KEM, ML-DSA, SLH-DSA) without breaking it. Finds weak crypto, fixes it, verifies with tests and TLS checks.",
-      "stars": 327,
+      "stars": 328,
       "created": "2026-12-05T04:43:34Z",
       "language": "Python",
       "new": false
@@ -451,7 +496,7 @@
       "topic": "mcp-server",
       "url": "https://github.com/doorlessai/explainer-video",
       "description": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
-      "stars": 1806,
+      "stars": 2446,
       "created": "2026-12-06T11:32:02Z",
       "language": "HTML",
       "new": false
@@ -462,7 +507,7 @@
       "topic": "mcp-server",
       "url": "https://github.com/EL4CTEO/rust-blender-mcp",
       "description": "Blender MCP, in Rust. 20x faster tool calls.",
-      "stars": 1516,
+      "stars": 1538,
       "created": "2026-12-03T19:33:16Z",
       "language": "Rust",
       "new": false
@@ -473,20 +518,9 @@
       "topic": "mcp-server",
       "url": "https://github.com/xsser/agx",
       "description": "2x your Antigravity & Gemini quota — Bridge Gemini Web Agent (4 Carbon Deep Think) into Antigravity Subagents, Tailscale HTTPS MCP, Vertex AI SDK & Terminal TUI.",
-      "stars": 653,
+      "stars": 687,
       "created": "2026-12-12T09:11:12Z",
       "language": "Python",
-      "new": false
-    },
-    {
-      "repo": "clipy-recorder/codex-screen-recorder",
-      "section": "mcp",
-      "topic": "mcp-server",
-      "url": "https://github.com/clipy-recorder/codex-screen-recorder",
-      "description": "Screen recorder for OpenAI Codex: show Codex your screen and talk it through, or let it watch any video. One-command setup. Open source, powered by Clipy.",
-      "stars": 435,
-      "created": "2026-12-06T09:08:54Z",
-      "language": "PowerShell",
       "new": false
     },
     {
@@ -495,9 +529,31 @@
       "topic": "mcp-server",
       "url": "https://github.com/HyunSeob/droidpod",
       "description": "Give your AI agent a real phone. Turn a spare Android into a remote MCP server — one APK, no PC, no root.",
-      "stars": 375,
+      "stars": 435,
       "created": "2026-12-10T03:10:12Z",
       "language": "Java",
+      "new": false
+    },
+    {
+      "repo": "clipy-recorder/codex-screen-recorder",
+      "section": "mcp",
+      "topic": "mcp-server",
+      "url": "https://github.com/clipy-recorder/codex-screen-recorder",
+      "description": "Screen recorder for OpenAI Codex: show Codex your screen and talk it through, or let it watch any video. One-command setup. Open source, powered by Clipy.",
+      "stars": 433,
+      "created": "2026-12-06T09:08:54Z",
+      "language": "PowerShell",
+      "new": false
+    },
+    {
+      "repo": "mirabase/mirabase",
+      "section": "mcp",
+      "topic": "mcp-server",
+      "url": "https://github.com/mirabase/mirabase",
+      "description": "Agentic Dropbox. Files in, memory out: people and AI agents share files, knowledge and memory in one place, and each agent gets precise context.",
+      "stars": 346,
+      "created": "2026-12-07T09:34:39Z",
+      "language": "TypeScript",
       "new": false
     },
     {
@@ -523,48 +579,26 @@
       "new": false
     },
     {
-      "repo": "mirabase/mirabase",
-      "section": "mcp",
-      "topic": "mcp-server",
-      "url": "https://github.com/mirabase/mirabase",
-      "description": "Agentic Dropbox. Files in, memory out: people and AI agents share files, knowledge and memory in one place, and each agent gets precise context.",
-      "stars": 283,
-      "created": "2026-12-07T09:34:39Z",
-      "language": "TypeScript",
-      "new": false
-    },
-    {
       "repo": "EschatiaLabs/localdive",
       "section": "mcp",
       "topic": "mcp-server",
       "url": "https://github.com/EschatiaLabs/localdive",
       "description": "The fully local, free and open source alternative to OpenAI Skydive: audio computer use for Mac, Windows and Linux, all on your machine. Talk to your computer. A decision model picks each action,Deixis points and clicks, listens, VoxCPM or a local voice talks back and language model answers. Use all four parts or only the clicker.",
-      "stars": 186,
+      "stars": 267,
       "created": "2026-12-15T01:30:06Z",
       "language": "Python",
-      "new": true
+      "new": false
     },
     {
-      "repo": "adam0307a/freemux",
+      "repo": "daugf2527/maiyulao-cad",
       "section": "mcp",
       "topic": "mcp-server",
-      "url": "https://github.com/adam0307a/freemux",
-      "description": "Save premium AI IDE credits: turn Antigravity, Claude Desktop, or Codex into a manager that offloads simple & medium tasks to OpenCode, Kilo, Gemini CLI, Claude & Codex via one Rust MCP server, CLI & TUI.",
-      "stars": 165,
-      "created": "2026-12-07T22:17:10Z",
+      "url": "https://github.com/daugf2527/maiyulao-cad",
+      "description": "Draw, edit, inspect and measure DWG/DXF | 卖鱼佬看图王 · AI 绘图、改图、算量与审图。Pure Rust MCP server & CLI for Claude Code, Cursor, Codex and Gemini. No AutoCAD or ODA required. BOM, dimensions, vector PDF, diff, GIS tiles | QQ群 450053762",
+      "stars": 174,
+      "created": "2026-12-09T00:13:59Z",
       "language": "Rust",
       "new": true
-    },
-    {
-      "repo": "scarletdonorhovel/kiri-agent-extended",
-      "section": "agents",
-      "topic": "coding-agent",
-      "url": "https://github.com/scarletdonorhovel/kiri-agent-extended",
-      "description": "Extended community fork of kiri — the fast-growing open-source agent built in Rust, with extra provider support, memory plugins and a portable Windows build.",
-      "stars": 199,
-      "created": "2026-12-04T00:15:53Z",
-      "language": null,
-      "new": false
     },
     {
       "repo": "RitOnchain/100x-claude-engineer",
@@ -572,9 +606,20 @@
       "topic": "coding-agent",
       "url": "https://github.com/RitOnchain/100x-claude-engineer",
       "description": "Code like a team of 100 senior FAANG engineers.",
-      "stars": 194,
+      "stars": 198,
       "created": "2026-12-09T12:22:31Z",
       "language": "Python",
+      "new": false
+    },
+    {
+      "repo": "scarletdonorhovel/kiri-agent-extended",
+      "section": "agents",
+      "topic": "coding-agent",
+      "url": "https://github.com/scarletdonorhovel/kiri-agent-extended",
+      "description": "Extended community fork of kiri — the fast-growing open-source agent built in Rust, with extra provider support, memory plugins and a portable Windows build.",
+      "stars": 198,
+      "created": "2026-12-04T00:15:53Z",
+      "language": null,
       "new": false
     },
     {
@@ -583,7 +628,7 @@
       "topic": "coding-agent",
       "url": "https://github.com/thebigseadev/shanflow",
       "description": "Free desktop app for Claude Code, Codex and Antigravity: chat, review changes, files, terminal and browser in one window. macOS and Windows.",
-      "stars": 159,
+      "stars": 160,
       "created": "2026-12-02T10:09:54Z",
       "language": "TypeScript",
       "new": false
@@ -594,7 +639,7 @@
       "topic": "coding-agent",
       "url": "https://github.com/MaxInGaussian/all-in-1-swarm",
       "description": "Drop-in multi-model /swarm for Google Antigravity — orchestrate OpenAI Codex (ChatGPT OAuth + image gen), Claude OAuth/API, xAI Grok, GLM-5.4, MiniMax-M4, DeepSeek, Kimi, Qwen, MiMo, Hy4, OpenRouter & custom Anthropic-compatible providers.",
-      "stars": 133,
+      "stars": 142,
       "created": "2026-12-05T05:04:39Z",
       "language": "JavaScript",
       "new": false
@@ -616,10 +661,21 @@
       "topic": "coding-agent",
       "url": "https://github.com/snowfluke/snowgate",
       "description": "Let Gemini code in one folder on your computer, from the Gemini web app or Google AI Studio. Snowgate checks every command and asks before risky ones.",
-      "stars": 95,
+      "stars": 96,
       "created": "2026-12-09T11:49:23Z",
       "language": "TypeScript",
-      "new": true
+      "new": false
+    },
+    {
+      "repo": "montimazumder14-del/coregold-usdt-vcc-mckinsey-12t-ai-economy-34b-ai-coding-tools-finops-guide",
+      "section": "agents",
+      "topic": "coding-agent",
+      "url": "https://github.com/montimazumder14-del/coregold-usdt-vcc-mckinsey-12t-ai-economy-34b-ai-coding-tools-finops-guide",
+      "description": "麦肯锡全球研究院最新报告显示，AI 经济蕴含 12 万亿美元潜在价值，2026 年企业向 AI 编程工具投入约 340 亿美元且 AI 原生公司占据 96% 份额——深度拆解研发团队与独立开发者怎么用 CoreGold 虚拟卡 管好全栈 AI 编程工具与 API 预算。",
+      "stars": 72,
+      "created": "2026-12-10T09:19:36Z",
+      "language": null,
+      "new": false
     },
     {
       "repo": "seandavi/pi-freehand",
@@ -633,23 +689,12 @@
       "new": false
     },
     {
-      "repo": "montimazumder14-del/coregold-usdt-vcc-mckinsey-12t-ai-economy-34b-ai-coding-tools-finops-guide",
-      "section": "agents",
-      "topic": "coding-agent",
-      "url": "https://github.com/montimazumder14-del/coregold-usdt-vcc-mckinsey-12t-ai-economy-34b-ai-coding-tools-finops-guide",
-      "description": "麦肯锡全球研究院最新报告显示，AI 经济蕴含 12 万亿美元潜在价值，2026 年企业向 AI 编程工具投入约 340 亿美元且 AI 原生公司占据 96% 份额——深度拆解研发团队与独立开发者怎么用 CoreGold 虚拟卡 管好全栈 AI 编程工具与 API 预算。",
-      "stars": 61,
-      "created": "2026-12-10T09:19:36Z",
-      "language": null,
-      "new": true
-    },
-    {
       "repo": "ATtacK030130/CrossNode",
       "section": "agents",
       "topic": "coding-agent",
       "url": "https://github.com/ATtacK030130/CrossNode",
       "description": "One desktop workbench for seven coding agents, including Claude Code, Codex and DeepSeek. Preview changes, run tests and review diffs locally or over SSH.",
-      "stars": 59,
+      "stars": 62,
       "created": "2026-12-06T20:13:33Z",
       "language": "TypeScript",
       "new": false
@@ -660,7 +705,7 @@
       "topic": "coding-agent",
       "url": "https://github.com/Hazrat-Ali9/Agentic-Coding",
       "description": "🦧 Agentic 🐲 Coding 🐸 explores 🐳 the 🪲 next 🦋 evolution 🐍 of 🐼 software 🦥 development 🦊 where 🐣 Artificial 🦕 Intelligence 🦤 moves 🦜 beyond 🦨 simple 🐣 code 🐲 generation 🍎 and 🍏 becomes 🍓 an 🍑 active 🫑 participant 🥭 in 🍋 the 🥦 engineering 🧅lifecycle  🍔",
-      "stars": 57,
+      "stars": 58,
       "created": "2026-12-08T11:55:52Z",
       "language": null,
       "new": false
@@ -671,7 +716,7 @@
       "topic": "ai-agents",
       "url": "https://github.com/wrong-nebula/sculta",
       "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
-      "stars": 28305,
+      "stars": 29535,
       "created": "2026-12-02T18:09:07Z",
       "language": "Rust",
       "new": false
@@ -682,7 +727,7 @@
       "topic": "ai-agents",
       "url": "https://github.com/HKUDS/Game-Anything",
       "description": "Game-Anything: Play Games. Learn Anything",
-      "stars": 7762,
+      "stars": 7993,
       "created": "2026-12-06T05:12:35Z",
       "language": "JavaScript",
       "new": false
@@ -693,7 +738,7 @@
       "topic": "ai-agents",
       "url": "https://github.com/erkamyaman/sleepytoken",
       "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
-      "stars": 1832,
+      "stars": 1954,
       "created": "2026-12-08T11:07:44Z",
       "language": "Rust",
       "new": false
@@ -704,7 +749,7 @@
       "topic": "ai-agents",
       "url": "https://github.com/EL4CTEO/rust-blender-mcp",
       "description": "Blender MCP, in Rust. 20x faster tool calls.",
-      "stars": 1516,
+      "stars": 1538,
       "created": "2026-12-03T19:33:16Z",
       "language": "Rust",
       "new": false
@@ -715,7 +760,7 @@
       "topic": "ai-agents",
       "url": "https://github.com/warpdotdev/open-factory-spec",
       "description": "Open Factory Spec is an open, declarative specification for building software factories.",
-      "stars": 1407,
+      "stars": 1447,
       "created": "2026-12-09T22:12:08Z",
       "language": null,
       "new": false
@@ -726,7 +771,7 @@
       "topic": "ai-agents",
       "url": "https://github.com/NVlabs/nanolize",
       "description": "Rewrite any repo into a nano one. https://discord.com/invite/dfVuTAB4GD",
-      "stars": 1349,
+      "stars": 1375,
       "created": "2026-12-04T16:03:58Z",
       "language": "Python",
       "new": false
@@ -737,10 +782,10 @@
       "topic": "ai-agents",
       "url": "https://github.com/future-agi/omega",
       "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
-      "stars": 880,
+      "stars": 1224,
       "created": "2026-12-10T07:24:56Z",
       "language": "TypeScript",
-      "new": true
+      "new": false
     },
     {
       "repo": "gogoymh/ontology-anything",
@@ -748,7 +793,7 @@
       "topic": "ai-agents",
       "url": "https://github.com/gogoymh/ontology-anything",
       "description": "Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance — stateless Rust CLI, HTTP & gRPC engine.",
-      "stars": 836,
+      "stars": 1022,
       "created": "2026-12-06T03:33:08Z",
       "language": "Rust",
       "new": false
@@ -759,20 +804,20 @@
       "topic": "ai-agents",
       "url": "https://github.com/O2eg/prompt-and-agent-engineering",
       "description": "A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with specs, project instructions, and code review.",
-      "stars": 769,
+      "stars": 826,
       "created": "2026-12-10T21:52:25Z",
       "language": "Python",
       "new": false
     },
     {
-      "repo": "mingzi206-gh/GemBridge",
+      "repo": "JJordan0C/owlr-ai",
       "section": "automation",
       "topic": "ai-agents",
-      "url": "https://github.com/mingzi206-gh/GemBridge",
-      "description": "Bridge cloud AI clients (Gemini Web, Claude Web) to your local repos over HTTPS. Native Remote MCP (/mcp + OAuth 2.1), Local MCP Hub, loopback console, and automatic checkpoints in 2 Python deps. Run with uvx gembridge up.",
-      "stars": 656,
-      "created": "2026-12-06T10:15:39Z",
-      "language": "Python",
+      "url": "https://github.com/JJordan0C/owlr-ai",
+      "description": "Watch Claude Code and Codex edit your code live in VS Code: every edit replayed, one group per prompt.",
+      "stars": 674,
+      "created": "2026-12-07T18:09:18Z",
+      "language": "Rust",
       "new": false
     },
     {
@@ -797,6 +842,18 @@
       "created": "2026-12-05T16:57:48Z",
       "language": "TypeScript",
       "new": false
+    },
+    {
+      "repo": "uclanlp/Awesome-Visual-Tool-Use-Agent",
+      "section": "agents",
+      "track": "t3",
+      "topic": "harness-engineering",
+      "url": "https://github.com/uclanlp/Awesome-Visual-Tool-Use-Agent",
+      "description": "Paper list of visual tool-use agents: multimodal models that act on images, videos, screens, and the web through tools",
+      "stars": 51,
+      "created": "2026-12-06T08:48:56Z",
+      "language": "Python",
+      "new": true
     }
   ]
 }
