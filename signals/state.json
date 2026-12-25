@@ -2,63 +2,63 @@
   "awesome": {
     "hesreallyhim/awesome-claude-code": {
       "sha": "1c88da78767b4ae664e76861b7afc17a2754d4d4",
-      "date": "2026-12-24T11:35:54.233Z"
+      "date": "2026-12-25T11:36:00.878Z"
     },
     "jqueryscript/awesome-claude-code": {
       "sha": "4d0db41e85da437e354a8efcac6e8201d3b187d0",
-      "date": "2026-12-24T11:35:54.432Z"
+      "date": "2026-12-25T11:36:01.395Z"
     },
     "ComposioHQ/awesome-claude-skills": {
       "sha": "be2a406907dbc61b73e6827ded415c96139d13a2",
-      "date": "2026-12-24T11:35:54.658Z"
+      "date": "2026-12-25T11:36:01.944Z"
     },
     "travisvn/awesome-claude-skills": {
       "sha": "1da55aa810f206d3fe2005e7e3989b15a275d942",
-      "date": "2026-12-24T11:35:54.865Z"
+      "date": "2026-12-25T11:36:02.202Z"
     },
     "VoltAgent/awesome-agent-skills": {
       "sha": "a6f9992ceaef05841a9b92e6849d90004a61710c",
-      "date": "2026-12-24T11:35:55.111Z"
+      "date": "2026-12-25T11:36:02.498Z"
     },
     "VoltAgent/awesome-claude-code-subagents": {
       "sha": "408d3c9eee2d0c75c12a3abb5de29e53c2ca6b9e",
-      "date": "2026-12-24T11:35:55.346Z"
+      "date": "2026-12-25T11:36:02.764Z"
     },
     "punkpeye/awesome-mcp-servers": {
       "sha": "f225f117f92626e6b7d5d2912746d9269e3d037b",
-      "date": "2026-12-24T11:35:55.576Z"
+      "date": "2026-12-25T11:36:03.053Z"
     },
     "wong2/awesome-mcp-servers": {
       "sha": "39eb1d76d76e562657f3c657266a504cea159e23",
-      "date": "2026-12-24T11:35:55.813Z"
+      "date": "2026-12-25T11:36:03.308Z"
     },
     "appcypher/awesome-mcp-servers": {
       "sha": "280218b4bba97a49facf929f8012dec5e30384b6",
-      "date": "2026-12-24T11:35:56.034Z"
+      "date": "2026-12-25T11:36:03.546Z"
     },
     "e2b-dev/awesome-ai-agents": {
       "sha": "9596ab1e69fbbb6c95291141c8dab5c181083216",
-      "date": "2026-12-24T11:35:56.491Z"
+      "date": "2026-12-25T11:36:04.142Z"
     },
     "Shubhamsaboo/awesome-llm-apps": {
       "sha": "6c16b23f1bacd0fdf240bb5141ef45e59e82c306",
-      "date": "2026-12-24T11:35:56.970Z"
+      "date": "2026-12-25T11:36:04.485Z"
     },
     "github/awesome-copilot": {
       "sha": "5269f7ea2d6c3a9bfda5ed878b6726cf509121fd",
-      "date": "2026-12-24T11:35:57.418Z"
+      "date": "2026-12-25T11:36:04.741Z"
     },
     "VoltAgent/official-mcp-servers": {
       "sha": "3964a7030860613df3550c6c58974ea10615498f",
-      "date": "2026-12-24T11:35:56.273Z"
+      "date": "2026-12-25T11:36:03.857Z"
     },
     "Picrew/awesome-agent-harness": {
       "sha": "1ae44c112978de3fdaaad5d199cb3ce8580e44f3",
-      "date": "2026-12-24T11:35:57.640Z"
+      "date": "2026-12-25T11:36:04.987Z"
     },
     "AutoJunjie/awesome-agent-harness": {
       "sha": "1e3f26371ec1a765efe0268b1e63374bee2aaa04",
-      "date": "2026-12-24T11:35:57.856Z"
+      "date": "2026-12-25T11:36:05.235Z"
     }
   },
   "releases": {
@@ -72,7 +72,7 @@
     "cline/cline": "v4.1.30",
     "microsoft/playwright-mcp": "v0.0.88",
     "github/github-mcp-server": "v2.4.2",
-    "upstash/context7": "@upstash/context7-mcp@4.9.19",
+    "upstash/context7": "@upstash/context7-mcp@4.9.20",
     "laravel/framework": "v13.49.0",
     "laravel/boost": "v2.11.2",
     "laravel/ai": "v1.7.0",
@@ -85,7 +85,7 @@
     "microsoft/playwright": "v1.66.1",
     "github/spec-kit": "v1.5.1",
     "n8n-io/n8n": "n8n@3.8.2",
-    "ollama/ollama": "v0.40.25",
+    "ollama/ollama": "v0.40.26",
     "vercel/ai": "ai@7.1.20",
     "docker/compose": "v5.8.1",
     "coollabsio/coolify": "v4.7.13",
@@ -95,10 +95,10 @@
     "Chorus-AIDLC/Chorus": "v0.25.0",
     "awslabs/aidlc-workflows": "v2.12.0",
     "UKGovernmentBEIS/inspect_ai": "0.3.298",
-    "OpenHands/OpenHands": "v1.59.0",
+    "OpenHands/OpenHands": "v1.60.0",
     "e2b-dev/E2B": "v0.1.4",
     "kubernetes-sigs/agent-sandbox": "v1.0.15",
-    "multica-ai/multica": "v0.17.3",
+    "multica-ai/multica": "v0.17.4",
     "paperclipai/paperclip": "v2026.1221.0",
     "bmad-code-org/BMAD-METHOD": "v7.3.0",
     "langfuse/langfuse": "v4.105.0",
@@ -435,26 +435,26 @@
     "Jonnyhlkw/muse-xkit": "2026-12-24",
     "michaelheina/threejs-cinematic-skill-for-agents": "2026-12-12",
     "mingzi206-gh/GemBridge": "2026-12-19",
-    "hejingzhouai/geminidock": "2026-12-24",
+    "hejingzhouai/geminidock": "2026-12-25",
     "maobao-ai/banana3-25d-parallax": "2026-12-23",
     "O2eg/prompt-and-agent-engineering": "2026-12-24",
-    "xsser/agx": "2026-12-24",
+    "xsser/agx": "2026-12-25",
     "mirabase/mirabase": "2026-12-21",
     "RitOnchain/100x-claude-engineer": "2026-12-23",
     "gogoymh/ontology-anything": "2026-12-20",
     "doorlessai/explainer-video": "2026-12-20",
     "hardikrana111h-spec/trade-stories-dsl": "2026-12-23",
-    "Intelfy-Co/virality-skills": "2026-12-24",
+    "Intelfy-Co/virality-skills": "2026-12-25",
     "clipy-recorder/codex-screen-recorder": "2026-12-20",
     "HyunSeob/droidpod": "2026-12-24",
     "thebigseadev/shanflow": "2026-12-16",
     "zk19177/cursor-ai-windows": "2026-12-14",
     "php-stdnum/php-stdnum": "2026-12-14",
     "JJordan0C/owlr-ai": "2026-12-21",
-    "WinkLore/cartoon-shorts-kit": "2026-12-24",
+    "WinkLore/cartoon-shorts-kit": "2026-12-25",
     "Priyanshu-byte-coder/contributor-magnet": "2026-12-16",
-    "flowith-ai/awesome-gpt-6.3-astra": "2026-12-24",
-    "EschatiaLabs/localdive": "2026-12-24",
+    "flowith-ai/awesome-gpt-6.3-astra": "2026-12-25",
+    "EschatiaLabs/localdive": "2026-12-25",
     "adam0307a/freemux": "2026-12-16",
     "snowfluke/snowgate": "2026-12-23",
     "montimazumder14-del/coregold-usdt-vcc-mckinsey-12t-ai-economy-34b-ai-coding-tools-finops-guide": "2026-12-24",
@@ -462,68 +462,80 @@
     "PHUMWIWAT/3d-inflate": "2026-12-21",
     "daugf2527/maiyulao-cad": "2026-12-23",
     "uclanlp/Awesome-Visual-Tool-Use-Agent": "2026-12-20",
-    "nexu-io/opentv": "2026-12-24",
-    "TiElixir/blender-anything": "2026-12-24",
+    "nexu-io/opentv": "2026-12-25",
+    "TiElixir/blender-anything": "2026-12-25",
     "DeadInternetStudios/unslop-godot": "2026-12-17",
-    "dario-codes/dario": "2026-12-24",
-    "justrach/firelang": "2026-12-24",
-    "LambdaTest/embody": "2026-12-24",
-    "GuptaAminata/cartoon-animator-5-pipeline": "2026-12-24",
-    "DeadInternetStudios/dead-internet-skills": "2026-12-24",
-    "web-casa/divemakeup": "2026-12-24",
-    "ZSeven-W/craft-flow": "2026-12-24",
-    "off-grid-ai/qwen4-phone": "2026-12-24",
-    "AutonomOps/OpenDevv": "2026-12-24",
-    "xuliang2024/lowb": "2026-12-24",
-    "A7s-AI/a7s-builder": "2026-12-24",
-    "bubu-brain-com/skills": "2026-12-24",
+    "dario-codes/dario": "2026-12-25",
+    "justrach/firelang": "2026-12-25",
+    "LambdaTest/embody": "2026-12-25",
+    "GuptaAminata/cartoon-animator-5-pipeline": "2026-12-25",
+    "DeadInternetStudios/dead-internet-skills": "2026-12-25",
+    "web-casa/divemakeup": "2026-12-25",
+    "ZSeven-W/craft-flow": "2026-12-25",
+    "off-grid-ai/qwen4-phone": "2026-12-25",
+    "AutonomOps/OpenDevv": "2026-12-25",
+    "xuliang2024/lowb": "2026-12-25",
+    "A7s-AI/a7s-builder": "2026-12-25",
+    "bubu-brain-com/skills": "2026-12-25",
     "grimesprg/Paper-Review-And-Digest": "2026-12-23",
-    "rustyardorg/rustyard": "2026-12-24",
-    "ftooling/fcode": "2026-12-24",
-    "yigitkucuk/zerogrep": "2026-12-22",
-    "Bndrwe/bob": "2026-12-24",
+    "rustyardorg/rustyard": "2026-12-25",
+    "ftooling/fcode": "2026-12-25",
+    "yigitkucuk/zerogrep": "2026-12-25",
+    "Bndrwe/bob": "2026-12-25",
     "bubugx/lumo": "2026-12-22",
-    "Harrypatria/senior-fde": "2026-12-24",
+    "Harrypatria/senior-fde": "2026-12-25",
     "dohocanis673-source/coregold-usdt-vcc-claude-duet-waitlist-lifted-pro-team-billing-guide": "2026-12-22",
     "DsokeyyV/web-vuln-skills": "2026-12-22",
     "Carm1ne6/quant-strategies": "2026-12-24",
-    "Sudhendra/pretrain-index": "2026-12-24",
+    "Sudhendra/pretrain-index": "2026-12-25",
     "amesh-dev/A.ME": "2026-12-22",
-    "shino369/echan": "2026-12-24",
+    "shino369/echan": "2026-12-25",
     "stencil-hq/tern": "2026-12-22",
     "willowpaxos9178/laravel-otel-kit": "2026-12-21",
-    "tungstengo/tungsten": "2026-12-24",
-    "XHToken/spark-ace-harness": "2026-12-24",
-    "crispens/fanqiecli": "2026-12-24",
+    "tungstengo/tungsten": "2026-12-25",
+    "XHToken/spark-ace-harness": "2026-12-25",
+    "crispens/fanqiecli": "2026-12-25",
     "manassiradao368-tech/coregold-usdt-vcc-rivian-claude-openai-voice-ev-multi-model-billing-guide": "2026-12-22",
     "Mars-CRM-Agent/OpenSkydive": "2026-12-24",
     "nekt0/free-trading-apis": "2026-12-22",
-    "yyexee/dsh-go": "2026-12-24",
-    "vharness/veriDSH": "2026-12-24",
+    "yyexee/dsh-go": "2026-12-25",
+    "vharness/veriDSH": "2026-12-25",
     "icodehq/icode-dive": "2026-12-23",
-    "khang99kl/orca": "2026-12-24",
-    "chen9965/skillblock": "2026-12-24",
+    "khang99kl/orca": "2026-12-25",
+    "chen9965/skillblock": "2026-12-25",
     "LinklyAI/awesome-ai-design-skills": "2026-12-23",
     "pkid9212/pixelbanana-skills": "2026-12-24",
     "binkljinokef/rea": "2026-12-24",
     "tonyzedginidze/svgdiagram": "2026-12-24",
-    "casoukmilert/ponytail": "2026-12-24",
-    "Andrea010725/tokendiet": "2026-12-24",
-    "lymvista/DeskDive": "2026-12-24",
-    "binkljinokef/hyperframes": "2026-12-24",
-    "jidouqie/goldcage": "2026-12-24",
+    "casoukmilert/ponytail": "2026-12-25",
+    "Andrea010725/tokendiet": "2026-12-25",
+    "lymvista/DeskDive": "2026-12-25",
+    "binkljinokef/hyperframes": "2026-12-25",
+    "jidouqie/goldcage": "2026-12-25",
     "ABurakk/paywall-expert": "2026-12-24",
-    "kbansal41/waves-cla-effects": "2026-12-24",
-    "j3lte/dutch-data": "2026-12-24",
-    "CharlieDreemur/Anyone3D": "2026-12-24",
-    "UcheKulkarni94/cinema-4d-2025": "2026-12-24",
-    "HarukiExplorer/TsubuNova": "2026-12-24",
-    "minpeter/iosmux": "2026-12-24",
-    "thom-heinrich/piratecontextprotocol": "2026-12-24",
-    "hemantfoster/meilisearch": "2026-12-24",
-    "laual1994/singlestore-ai": "2026-12-24",
-    "repodebughub84/pydantic-ai": "2026-12-24",
-    "GrahamPrecious2002/openai-evals": "2026-12-24",
-    "muratwoods2001/axolotl": "2026-12-24"
+    "kbansal41/waves-cla-effects": "2026-12-25",
+    "j3lte/dutch-data": "2026-12-25",
+    "CharlieDreemur/Anyone3D": "2026-12-25",
+    "UcheKulkarni94/cinema-4d-2025": "2026-12-25",
+    "HarukiExplorer/TsubuNova": "2026-12-25",
+    "minpeter/iosmux": "2026-12-25",
+    "thom-heinrich/piratecontextprotocol": "2026-12-25",
+    "hemantfoster/meilisearch": "2026-12-25",
+    "laual1994/singlestore-ai": "2026-12-25",
+    "repodebughub84/pydantic-ai": "2026-12-25",
+    "GrahamPrecious2002/openai-evals": "2026-12-25",
+    "muratwoods2001/axolotl": "2026-12-25",
+    "adaptyteam/paywall-expert": "2026-12-25",
+    "mcncarl/yichen-research-skill": "2026-12-25",
+    "ndragun92/gamedev-craft": "2026-12-25",
+    "nyosegawa/muse-talk": "2026-12-25",
+    "cayden970207/nb3-pixel-scene-craft": "2026-12-25",
+    "Roycarolyn4/quest-spotlight-for-sql-server-14": "2026-12-25",
+    "owl-client/quest-toad-for-sql-server-8": "2026-12-25",
+    "ThinkFlowLab/openSkydive": "2026-12-25",
+    "bharinosha/t3code": "2026-12-25",
+    "directed-games/charbaby": "2026-12-25",
+    "Audrey-cn/agent-dispatch": "2026-12-25",
+    "OpenBMB/CPM-o-Desktop": "2026-12-25"
   }
 }
